@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ACLHoster/ACLHoster.csproj" />
+  <Project Path="TestLib/TestLib.csproj" />
+</Solution>
